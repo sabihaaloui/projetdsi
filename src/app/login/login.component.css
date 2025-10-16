@@ -1,0 +1,62 @@
+/* ===== Style global pour les formulaires ISET Jendouba ===== */
+
+.container {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 40px 30px;
+  margin: 70px auto;
+  position: relative;
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 20px auto;
+  width: 80px;
+  height: 80px;
+}
+
+h2 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+form label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #ced4da;
+  margin-bottom: 15px;
+  transition: all 0.3s ease-in-out;
+}
+
+.form-control:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 6px rgba(40, 167, 69, 0.3);
+}
+
+button {
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+/* Style spécifique login */
+h2.text-primary {
+  color: #007bff;
+}
+
+/* Style spécifique register */
+h2.text-success {
+  color: #28a745;
+}
